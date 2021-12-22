@@ -17,7 +17,9 @@
   - [ ] [Aligning Superhuman AI with Human Behavior: Chess as a Model System](https://arxiv.org/abs/2006.01855)
 - [ ] [Crazy Ara](https://github.com/QueensGambit/CrazyAra)
   - [ ] [Improving AlphaZero Using Monte-Carlo Graph Search](https://ojs.aaai.org/index.php/ICAPS/article/view/15952)
-  - [ ] [Learning to play the Chess Variant Crazyhouse above World Champion Level with Deep Neural Networks and Human Data](https://www.frontiersin.org/articles/10.3389/frai.2020.00024/full)
+  - [ ] [Learning to play the Chess Variant Crazyhouse above World Champion
+    Level with Deep Neural Networks and Human
+    Data](https://www.frontiersin.org/articles/10.3389/frai.2020.00024/full)
   - [ ] [Assessing Popular Chess Variants Using Deep Reinforcement Learning](https://ml-research.github.io/papers/gehrke2021assessing.pdf)
   - [ ] [Deep Reinforcement Learning for Crazyhouse](https://ml-research.github.io/papers/czech2019deep.pdf)
 
