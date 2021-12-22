@@ -20,3 +20,11 @@
   - [ ] [Learning to play the Chess Variant Crazyhouse above World Champion Level with Deep Neural Networks and Human Data](https://www.frontiersin.org/articles/10.3389/frai.2020.00024/full)
   - [ ] [Assessing Popular Chess Variants Using Deep Reinforcement Learning](https://ml-research.github.io/papers/gehrke2021assessing.pdf)
   - [ ] [Deep Reinforcement Learning for Crazyhouse](https://ml-research.github.io/papers/czech2019deep.pdf)
+
+## Computer Chess Tournaments
+
+- [CCRL](http://ccrl.chessdom.com/ccrl/4040/)
+- [CEGT](http://www.cegt.net/40120new/40_120_ratinglist/40_120_AllVersion/rangliste.html)
+- [CCC](https://www.chess.com/computer-chess-championship)
+- [TCCC](https://en.wikipedia.org/wiki/Top_Chess_Engine_Championship)
+- [TCEC](https://en.wikipedia.org/wiki/Top_Chess_Engine_Championship#Tournament_results_%28TCEC%29)
