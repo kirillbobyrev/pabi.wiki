@@ -5,6 +5,7 @@
 ## Papers
 
 - [ ] [Pruning Game Tree by Rollouts](https://www.microsoft.com/en-us/research/wp-content/uploads/2014/11/huang_rollout.pdf)
+- [ ] [A Rollout-Based Search Algorithm Unifying MCTS and Alpha-Beta]()
 
 ## Engines with papers and code
 
