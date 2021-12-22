@@ -12,6 +12,7 @@
 
 - [ ] [Stockfish](https://github.com/official-stockfish/Stockfish)
 - [ ] [Leela Chess 0 (lc0)](https://lczero.org/)
+  - [ ] [Alpha Go Zero Cheat Sheet](https://adspassets.blob.core.windows.net/website/content/alpha_go_zero_cheat_sheet.png)
 - [ ] [Ceres](https://github.com/dje-dev/Ceres)
 - [ ] [Maia](https://github.com/CSSLab/maia-chess)
   - [ ] [Aligning Superhuman AI with Human Behavior: Chess as a Model System](https://arxiv.org/abs/2006.01855)
