@@ -11,8 +11,10 @@
 ### Popular and influential ones
 
 - [ ] [Stockfish](https://github.com/official-stockfish/Stockfish)
-- [ ] [Leela Chess 0 (lc0)](https://lczero.org/)
+- [ ] [Leela Chess 0 (lc0)](https://lczero.org/) (as an Open Source version of Alpha Go Zero)
+  - [ ] [Mastering the Game of Go with Deep Neural Networks and Tree Search (_The Alpha Go Paper_)](http://airesearch.com/wp-content/uploads/2016/01/deepmind-mastering-go.pdf)
   - [ ] [Alpha Go Zero Cheat Sheet](https://adspassets.blob.core.windows.net/website/content/alpha_go_zero_cheat_sheet.png)
+  - [ ] [Mastering the game of Go without human knowledge (_The Alpha Go Paper_)](https://discovery.ucl.ac.uk/id/eprint/10045895/1/agz_unformatted_nature.pdf)
 - [ ] [Ceres](https://github.com/dje-dev/Ceres)
 - [ ] [Maia](https://github.com/CSSLab/maia-chess)
   - [ ] [Aligning Superhuman AI with Human Behavior: Chess as a Model System](https://arxiv.org/abs/2006.01855)
