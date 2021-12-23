@@ -18,6 +18,7 @@
 ### Popular and influential ones
 
 - [ ] [Stockfish](https://github.com/official-stockfish/Stockfish)
+  - [ ] [Stockfish Evaluation Guide](https://hxim.github.io/Stockfish-Evaluation-Guide/)
 - [ ] [Leela Chess 0 (lc0)](https://lczero.org/) (as an Open Source version of Alpha Go Zero)
   - [ ] [Mastering the Game of Go with Deep Neural Networks and Tree Search (_The Alpha Go Paper_)](http://airesearch.com/wp-content/uploads/2016/01/deepmind-mastering-go.pdf)
   - [ ] [Alpha Go Zero Cheat Sheet](https://adspassets.blob.core.windows.net/website/content/alpha_go_zero_cheat_sheet.png)
