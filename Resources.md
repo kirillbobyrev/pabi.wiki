@@ -39,10 +39,20 @@
 - [ ] [KataGo[(https://github.com/lightvector/KataGo)
   - [ ] [Accelerating Self-Play Learning in Go](https://arxiv.org/abs/1902.10565)
 
-## Computer Chess Tournaments
+## Testing environments
 
-- [CCRL](http://ccrl.chessdom.com/ccrl/4040/)
+These environments can be used to estimate Pabi performance (ELO) and see it play agains other engines.
+
+- [CCRL](http://ccrl.chessdom.com/)
+  - [Blitz (2'+1")](http://ccrl.chessdom.com/ccrl/404/)
+  - [40/15 time forrmat](http://ccrl.chessdom.com/ccrl/4040/)
 - [CEGT](http://www.cegt.net/40120new/40_120_ratinglist/40_120_AllVersion/rangliste.html)
 - [CCC](https://www.chess.com/computer-chess-championship)
 - [TCCC](https://en.wikipedia.org/wiki/Top_Chess_Engine_Championship)
 - [TCEC](https://en.wikipedia.org/wiki/Top_Chess_Engine_Championship#Tournament_results_%28TCEC%29)
+
+## Training games
+
+- [CCRL](http://ccrl.chessdom.com/)
+- [Lichess database](https://database.lichess.org/)
+   - [Filtered Elite DB](https://lichess.org/team/lichess-elite-database)
