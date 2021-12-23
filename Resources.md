@@ -6,6 +6,11 @@
 
 - [ ] [Pruning Game Tree by Rollouts](https://www.microsoft.com/en-us/research/wp-content/uploads/2014/11/huang_rollout.pdf)
 - [ ] [A Rollout-Based Search Algorithm Unifying MCTS and Alpha-Beta]()
+- [ ] [Thinking Fast and Slow with Deep Learning and Tree Search](https://arxiv.org/abs/1705.08439v4)
+- [ ] [Dual Monte Carlo Tree Search](https://arxiv.org/abs/2103.11517v2)
+- [ ] [Watch the Unobserved: A Simple Approach to Parallelizing Monte Carlo Tree Search](https://arxiv.org/abs/1810.11755v5)
+- [ ] [Learning to Search with MCTSnets](https://arxiv.org/abs/1802.04697v2)
+- [ ] [Monte Carlo Tree Search: A Review of Recent Modifications and Applications](https://arxiv.org/abs/2103.04931)
 
 ## Engines with papers and code
 
@@ -26,6 +31,11 @@
     Data](https://www.frontiersin.org/articles/10.3389/frai.2020.00024/full)
   - [ ] [Assessing Popular Chess Variants Using Deep Reinforcement Learning](https://ml-research.github.io/papers/gehrke2021assessing.pdf)
   - [ ] [Deep Reinforcement Learning for Crazyhouse](https://ml-research.github.io/papers/czech2019deep.pdf)
+
+### Go Engines
+
+- [ ] [KataGo[(https://github.com/lightvector/KataGo)
+  - [ ] [Accelerating Self-Play Learning in Go](https://arxiv.org/abs/1902.10565)
 
 ## Computer Chess Tournaments
 
