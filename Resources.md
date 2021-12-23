@@ -47,6 +47,7 @@ These environments can be used to estimate Pabi performance (ELO) and see it pla
   - [Blitz (2'+1")](http://ccrl.chessdom.com/ccrl/404/)
   - [40/15 time forrmat](http://ccrl.chessdom.com/ccrl/4040/)
 - [The Chess.com Computer Chess Championship (CCCC)](https://www.chess.com/computer-chess-championship)
+  - [Information about CCCC](https://www.chess.com/news/view/announcing-the-new-computer-chess-championship)
 
 ## Training games
 
