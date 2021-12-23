@@ -9,6 +9,7 @@
 - [ ] [Thinking Fast and Slow with Deep Learning and Tree Search](https://arxiv.org/abs/1705.08439v4)
 - [ ] [Dual Monte Carlo Tree Search](https://arxiv.org/abs/2103.11517v2)
 - [ ] [Watch the Unobserved: A Simple Approach to Parallelizing Monte Carlo Tree Search](https://arxiv.org/abs/1810.11755v5)
+- [ ] [On Effective Parallelization of Monte Carlo Tree Search](https://arxiv.org/abs/2006.08785v2)
 - [ ] [Learning to Search with MCTSnets](https://arxiv.org/abs/1802.04697v2)
 - [ ] [Monte Carlo Tree Search: A Review of Recent Modifications and Applications](https://arxiv.org/abs/2103.04931)
 
