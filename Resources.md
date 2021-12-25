@@ -36,7 +36,7 @@
 
 ### Go Engines
 
-- [ ] [KataGo[(https://github.com/lightvector/KataGo)
+- [ ] [KataGo](https://github.com/lightvector/KataGo)
   - [ ] [Accelerating Self-Play Learning in Go](https://arxiv.org/abs/1902.10565)
 
 ## Testing environments
