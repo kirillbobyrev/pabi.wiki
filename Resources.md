@@ -37,6 +37,13 @@ Here is a list of useful resources to draw the ideas from.
   - [ ] [Deep Reinforcement Learning for Crazyhouse](https://ml-research.github.io/papers/czech2019deep.pdf)
 - [ ] [Ethereal](https://github.com/AndyGrant/Ethereal)
   - [ ] [Tuning](https://github.com/AndyGrant/Ethereal/blob/master/Tuning.pdf)
+- [ ] [Slow Chess]()
+  - [ ] [Strength](http://www.3dkingdoms.com/chess/strength.htm)
+  - [ ] [Implementation](http://www.3dkingdoms.com/chess/implementation.htm)
+  - [ ] [Automatic Tuning & Learning for Slow Chess Blitz Classic](http://www.3dkingdoms.com/chess/learning.html)
+
+---
+
 - [ ] [shakmaty](https://github.com/niklasf/shakmaty) is not a chess engine but an implantation of most important routines in Rust. A good reference to compare my imlpementations to.
 - [ ] [Walleye](https://github.com/MitchelPaulin/Walleye/tree/main/src) is a medium-strength chess engine in Rust with a good implementation.
 
