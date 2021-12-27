@@ -33,6 +33,8 @@
     Data](https://www.frontiersin.org/articles/10.3389/frai.2020.00024/full)
   - [ ] [Assessing Popular Chess Variants Using Deep Reinforcement Learning](https://ml-research.github.io/papers/gehrke2021assessing.pdf)
   - [ ] [Deep Reinforcement Learning for Crazyhouse](https://ml-research.github.io/papers/czech2019deep.pdf)
+- [ ] [Ethereal](https://github.com/AndyGrant/Ethereal)
+  - [ ] [Tuning](https://github.com/AndyGrant/Ethereal/blob/master/Tuning.pdf)
 
 ### Go Engines
 
