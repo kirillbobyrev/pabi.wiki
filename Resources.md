@@ -14,6 +14,8 @@ Here is a list of useful resources to draw the ideas from.
 - [ ] [On Effective Parallelization of Monte Carlo Tree Search](https://arxiv.org/abs/2006.08785v2)
 - [ ] [Learning to Search with MCTSnets](https://arxiv.org/abs/1802.04697v2)
 - [ ] [Monte Carlo Tree Search: A Review of Recent Modifications and Applications](https://arxiv.org/abs/2103.04931)
+- [ ] [Temporal difference learning and TD-Gammon](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5_UCvUgAAAAJ&alert_preview_top_rm=2&citation_for_view=5_UCvUgAAAAJ:4DMP91E08xMC)
+- [ ] [TD-Gammon, a self-teaching backgammon program, achieves master-level play](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5_UCvUgAAAAJ&alert_preview_top_rm=2&citation_for_view=5_UCvUgAAAAJ:ZHo1McVdvXMC)
 
 ## Engines with papers and code
 
