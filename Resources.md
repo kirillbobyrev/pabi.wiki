@@ -63,10 +63,10 @@ These environments can be used to estimate Pabi performance (ELO) and see it pla
   - [40/15 time forrmat](http://ccrl.chessdom.com/ccrl/4040/)
 - [The Chess.com Computer Chess Championship (CCCC)](https://www.chess.com/computer-chess-championship)
   - [Information about CCCC](https://www.chess.com/news/view/announcing-the-new-computer-chess-championship)
+- [TCEC](https://tcec-chess.com/)
 
 ## Training games
 
 - [CCRL](http://ccrl.chessdom.com/)
 - [Lichess database](https://database.lichess.org/)
    - [Filtered Elite DB](https://lichess.org/team/lichess-elite-database)
-- [TCEC](https://tcec-chess.com/)
