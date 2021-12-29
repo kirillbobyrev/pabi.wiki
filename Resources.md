@@ -69,3 +69,4 @@ These environments can be used to estimate Pabi performance (ELO) and see it pla
 - [CCRL](http://ccrl.chessdom.com/)
 - [Lichess database](https://database.lichess.org/)
    - [Filtered Elite DB](https://lichess.org/team/lichess-elite-database)
+- [TCEC](https://tcec-chess.com/)
