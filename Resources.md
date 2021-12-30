@@ -43,6 +43,8 @@ Here is a list of useful resources to draw the ideas from.
   - [ ] [Strength](http://www.3dkingdoms.com/chess/strength.htm)
   - [ ] [Implementation](http://www.3dkingdoms.com/chess/implementation.htm)
   - [ ] [Automatic Tuning & Learning for Slow Chess Blitz Classic](http://www.3dkingdoms.com/chess/learning.html)
+- [ ] [rustic](https://github.com/mvanthoor/rustic)
+  - [ ] [Rustic Book](https://rustic-chess.org/front_matter/title.html)
 
 ---
 
