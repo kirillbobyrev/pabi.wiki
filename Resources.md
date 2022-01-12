@@ -3,6 +3,8 @@ Here is a list of useful resources to draw the ideas from.
 ## Web pages
 
 - [ ] [Chess Programming Wiki](https://www.chessprogramming.org/Main_Page)
+- [ ] [Bruce Moreland articles](https://web.archive.org/web/20071026090003/http://www.brucemo.com/compchess/programming/index.htm)
+- [ ] [Robert Hyatt articles](https://web.archive.org/web/20110629052846/http://www.cis.uab.edu/hyatt/pubs.html)
 
 ## Papers
 
