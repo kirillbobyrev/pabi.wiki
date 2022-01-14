@@ -1,4 +1,4 @@
-Here is a list of useful resources to draw the ideas from.
+Here is a list of useful resources to draw the ideas from. Also, see a [list of chess-related repositories on GitHub](https://github.com/stars/kirillbobyrev/lists/chess).
 
 ## Web pages
 
