@@ -80,4 +80,4 @@ These environments can be used to estimate Pabi performance (ELO) and see it pla
 
 ## Misc
 
-- [Chess Engine in C](https://www.youtube.com/playlist?list=PLZ1QII7yudbc-Ky058TEaOstZHVbT-2hg) video series on YouTube
+- [ ] [Chess Engine in C](https://www.youtube.com/playlist?list=PLZ1QII7yudbc-Ky058TEaOstZHVbT-2hg) video series on YouTube
