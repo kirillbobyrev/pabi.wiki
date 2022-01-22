@@ -77,3 +77,7 @@ These environments can be used to estimate Pabi performance (ELO) and see it pla
 - [Lichess database](https://database.lichess.org/)
    - [Filtered Elite DB](https://lichess.org/team/lichess-elite-database)
 - NNUE training data, e.g. [this one on GDrive](https://drive.google.com/corp/drive/folders/1mftuzYdl9o6tBaceR3d_VBQIrgKJsFpl): taken from [Stockfish commit](https://github.com/official-stockfish/Stockfish/commit/f8c779dbe538315aa6f65556d0acf11640558504) after lc0 [blog post](https://lczero.org/blog/2021/06/the-importance-of-open-data/)
+
+## Misc
+
+- [Chess Engine in C](https://www.youtube.com/playlist?list=PLZ1QII7yudbc-Ky058TEaOstZHVbT-2hg) video series on YouTube
