@@ -54,6 +54,7 @@ Here is a list of useful resources to draw the ideas from. Also, see a [list of 
 - [ ] [shakmaty](https://github.com/niklasf/shakmaty) is not a chess engine but an implantation of most important routines in Rust. A good reference to compare my imlpementations to.
 - [ ] [Walleye](https://github.com/MitchelPaulin/Walleye/tree/main/src) is a medium-strength chess engine in Rust with a good implementation.
 - [ ] [Very fast move generator in Rust](https://github.com/jordanbray/chess)
+- [ ] [Pleco](https://github.com/sfleischman105/Pleco)
 
 ### Go Engines
 
