@@ -31,8 +31,6 @@ Here is a list of useful resources to draw the ideas from. Also, see a [list of 
   - [ ] [Alpha Go Zero Cheat Sheet](https://adspassets.blob.core.windows.net/website/content/alpha_go_zero_cheat_sheet.png)
   - [ ] [Mastering the game of Go without human knowledge (_The Alpha Go Paper_)](https://discovery.ucl.ac.uk/id/eprint/10045895/1/agz_unformatted_nature.pdf)
 - [ ] [Ceres](https://github.com/dje-dev/Ceres)
-- [ ] [Maia](https://github.com/CSSLab/maia-chess)
-  - [ ] [Aligning Superhuman AI with Human Behavior: Chess as a Model System](https://arxiv.org/abs/2006.01855)
 - [ ] [Crazy Ara](https://github.com/QueensGambit/CrazyAra)
   - [ ] [Improving AlphaZero Using Monte-Carlo Graph Search](https://ojs.aaai.org/index.php/ICAPS/article/view/15952)
   - [ ] [Learning to play the Chess Variant Crazyhouse above World Champion
@@ -46,15 +44,13 @@ Here is a list of useful resources to draw the ideas from. Also, see a [list of 
   - [ ] [Strength](http://www.3dkingdoms.com/chess/strength.htm)
   - [ ] [Implementation](http://www.3dkingdoms.com/chess/implementation.htm)
   - [ ] [Automatic Tuning & Learning for Slow Chess Blitz Classic](http://www.3dkingdoms.com/chess/learning.html)
-- [ ] [rustic](https://github.com/mvanthoor/rustic)
-  - [ ] [Rustic Book](https://rustic-chess.org/front_matter/title.html)
+- [ ] [Pleco](https://github.com/sfleischman105/Pleco)
 
 ---
 
 - [ ] [shakmaty](https://github.com/niklasf/shakmaty) is not a chess engine but an implantation of most important routines in Rust. A good reference to compare my imlpementations to.
 - [ ] [Walleye](https://github.com/MitchelPaulin/Walleye/tree/main/src) is a medium-strength chess engine in Rust with a good implementation.
 - [ ] [Very fast move generator in Rust](https://github.com/jordanbray/chess)
-- [ ] [Pleco](https://github.com/sfleischman105/Pleco)
 
 ### Go Engines
 
@@ -65,9 +61,6 @@ Here is a list of useful resources to draw the ideas from. Also, see a [list of 
 
 These environments can be used to estimate Pabi performance (ELO) and see it play agains other engines.
 
-- [CCRL](http://ccrl.chessdom.com/)
-  - [Blitz (2'+1")](http://ccrl.chessdom.com/ccrl/404/)
-  - [40/15 time forrmat](http://ccrl.chessdom.com/ccrl/4040/)
 - [The Chess.com Computer Chess Championship (CCCC)](https://www.chess.com/computer-chess-championship)
   - [Information about CCCC](https://www.chess.com/news/view/announcing-the-new-computer-chess-championship)
 - [TCEC](https://tcec-chess.com/)
@@ -75,9 +68,7 @@ These environments can be used to estimate Pabi performance (ELO) and see it pla
 ## Training games
 
 - [CCRL](http://ccrl.chessdom.com/)
-- [Lichess database](https://database.lichess.org/)
-   - [Filtered Elite DB](https://lichess.org/team/lichess-elite-database)
-- NNUE training data, e.g. [this one on GDrive](https://drive.google.com/corp/drive/folders/1mftuzYdl9o6tBaceR3d_VBQIrgKJsFpl): taken from [Stockfish commit](https://github.com/official-stockfish/Stockfish/commit/f8c779dbe538315aa6f65556d0acf11640558504) after lc0 [blog post](https://lczero.org/blog/2021/06/the-importance-of-open-data/)
+- lc0 self-play games training data, e.g. [this one on GDrive](https://drive.google.com/corp/drive/folders/1mftuzYdl9o6tBaceR3d_VBQIrgKJsFpl): taken from [Stockfish commit](https://github.com/official-stockfish/Stockfish/commit/f8c779dbe538315aa6f65556d0acf11640558504) from lc0 [blog post](https://lczero.org/blog/2021/06/the-importance-of-open-data/)
 
 ## Misc
 
