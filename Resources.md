@@ -32,6 +32,7 @@ Here is a list of useful resources to draw the ideas from. Also, see a [list of 
   - [ ] [Mastering the Game of Go with Deep Neural Networks and Tree Search (_The Alpha Go Paper_)](http://airesearch.com/wp-content/uploads/2016/01/deepmind-mastering-go.pdf)
   - [ ] [Alpha Go Zero Cheat Sheet](https://adspassets.blob.core.windows.net/website/content/alpha_go_zero_cheat_sheet.png)
   - [ ] [Mastering the game of Go without human knowledge (_The Alpha Go Paper_)](https://discovery.ucl.ac.uk/id/eprint/10045895/1/agz_unformatted_nature.pdf)
+  - [ ] [MuZero](https://arxiv.org/abs/1911.08265)
 - [ ] [Ceres](https://github.com/dje-dev/Ceres)
   - [ ] [Blog post on major search ideas](https://www.themissingdocs.net/?p=874)
 - [ ] [Crazy Ara](https://github.com/QueensGambit/CrazyAra)
