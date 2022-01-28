@@ -39,6 +39,7 @@ Here is a list of useful resources to draw the ideas from. Also, see a [list of 
   - [ ] [Alpha Go Zero Cheat Sheet](https://adspassets.blob.core.windows.net/website/content/alpha_go_zero_cheat_sheet.png)
   - [ ] [Mastering the game of Go without human knowledge (_The Alpha Go Paper_)](https://discovery.ucl.ac.uk/id/eprint/10045895/1/agz_unformatted_nature.pdf)
 - [ ] [Ceres](https://github.com/dje-dev/Ceres)
+  - [ ] [Blog post on major search ideas](https://www.themissingdocs.net/?p=874)
 - [ ] [Crazy Ara](https://github.com/QueensGambit/CrazyAra)
   - [ ] [Improving AlphaZero Using Monte-Carlo Graph Search](https://ojs.aaai.org/index.php/ICAPS/article/view/15952)
   - [ ] [Learning to play the Chess Variant Crazyhouse above World Champion
