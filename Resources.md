@@ -21,6 +21,7 @@ Here is a list of useful resources to draw the ideas from. Also, see a [list of 
 - [ ] [On Effective Parallelization of Monte Carlo Tree Search](https://arxiv.org/abs/2006.08785v2)
 - [ ] [The Second Type of Uncertainty in Monte Carlo Tree Search](https://arxiv.org/abs/2005.09645v1)
 - [ ] [Dual Monte Carlo Tree Search](https://arxiv.org/abs/2103.11517v2)
+- [ ] [Player of Games](https://arxiv.org/abs/2112.03178)
 
 ## Engines with papers and code
 
