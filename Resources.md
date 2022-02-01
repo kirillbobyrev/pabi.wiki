@@ -82,3 +82,4 @@ These environments can be used to estimate Pabi performance (ELO) and see it pla
 - [ ] [Simple AlphaZero Tutorial](https://web.stanford.edu/~surag/posts/alphazero.html)
 - [ ] https://github.com/asdfjkl/neural_network_chess
 - [ ] https://github.com/maxpumperla/deep_learning_and_the_game_of_go
+- [ ] [On the Road to Perfection? Evaluating Leela Chess Zero Against Endgame Tablebases](https://webdocs.cs.ualberta.ca/~mmueller/ps/2021/2021_Rejwana_ACG_Leela_chess_zero_paper.pdf)
